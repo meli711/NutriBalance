@@ -82,15 +82,48 @@ export async function renderRecipeDetailView(options: RecipeDetailViewOptions): 
       return `<tr><td>${name}</td><td>${formatNumber(ingredient.amountGrams)} g</td></tr>`
     })
     .join('')
+  const ingredientTable = `
+    <table class="recipe-detail__table">
+      <tbody>${ingredientRows}</tbody>
+    </table>`
+
+  // Mit Wortlaut aus der Vorlage (Instruktion 25): diesen zeigen, die
+  // Datenbank-Zuordnung bleibt als aufklappbare Berechnungsgrundlage sichtbar.
+  const ingredientGroups = recipe.ingredientGroups ?? []
+  const ingredientsHtml =
+    ingredientGroups.length > 0
+      ? `${ingredientGroups
+          .map(
+            (group) => `
+              ${group.title ? `<h3 class="recipe-detail__group-title">${group.title}</h3>` : ''}
+              <ul class="recipe-detail__ingredients">
+                ${group.items.map((item) => `<li>${item}</li>`).join('')}
+              </ul>`,
+          )
+          .join('')}
+        <details class="recipe-detail__basis">
+          <summary>Berechnungsgrundlage (Nährwertdatenbank)</summary>
+          ${ingredientTable}
+        </details>`
+      : ingredientTable
+
+  const steps = recipe.instructions ?? []
+  const preparationHtml =
+    steps.length > 0
+      ? `<h2>Zubereitung</h2>
+        <ol class="recipe-detail__steps">
+          ${steps.map((step) => `<li>${step}</li>`).join('')}
+        </ol>`
+      : ''
 
   container.innerHTML = `
     <section class="recipe-detail">
       <h1 class="type-heading-recipe">${recipe.name}</h1>
 
       <h2>Zutaten</h2>
-      <table class="recipe-detail__table">
-        <tbody>${ingredientRows}</tbody>
-      </table>
+      ${ingredientsHtml}
+
+      ${preparationHtml}
 
       <div data-summary-container></div>
 

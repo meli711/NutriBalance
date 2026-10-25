@@ -1,134 +1,257 @@
 [
   {
-    "id": "overnight-oats-banane",
-    "name": "Overnight Oats mit Banane",
-    "category": "Frühstück",
-    "ingredients": [
+    "id": "ofen-suesskartoffeln-poulet",
+    "name": "Ofen-Süsskartoffeln mit Poulet",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
       {
-        "foodId": "198",
-        "amountGrams": 50
-      },
-      {
-        "foodId": "62",
-        "amountGrams": 200
-      },
-      {
-        "foodId": "381",
-        "amountGrams": 100
-      },
-      {
-        "foodId": "472",
-        "amountGrams": 10
+        "items": [
+          "250 g Süsskartoffeln",
+          "120 g Pouletbrust",
+          "50 g Peperoni",
+          "20 g Microgreens",
+          "½ rote Zwiebel",
+          "70 g Cherrytomaten",
+          "50 g Rucola",
+          "10 g Kürbiskerne",
+          "ca. 1 EL natives Olivenöl",
+          "50 g Naturjoghurt mit lebenden Kulturen",
+          "½ Zitrone (Saft)",
+          "½ Knoblauchzehe",
+          "¼ TL Salz (ca. 1,2 g)"
+        ]
       }
     ],
-    "instructions": [
-      "Haferflocken mit Milch übergiessen und über Nacht im Kühlschrank quellen lassen.",
-      "Banane in Scheiben schneiden und mit Honig darauf verteilen."
-    ]
-  },
-  {
-    "id": "ruehrei-vollkornbrot",
-    "name": "Rührei mit Vollkornbrot",
-    "category": "Frühstück",
     "ingredients": [
       {
-        "foodId": "290",
+        "foodId": "13406",
+        "amountGrams": 250
+      },
+      {
+        "foodId": "22",
         "amountGrams": 120
       },
       {
-        "foodId": "14297",
+        "foodId": "360",
+        "amountGrams": 50
+      },
+      {
+        "foodId": "371",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "368",
+        "amountGrams": 40
+      },
+      {
+        "foodId": "348",
+        "amountGrams": 70
+      },
+      {
+        "foodId": "468",
+        "amountGrams": 50
+      },
+      {
+        "foodId": "276",
+        "amountGrams": 10
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 12
+      },
+      {
+        "foodId": "52",
+        "amountGrams": 50
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "356",
+        "amountGrams": 2
+      },
+      {
+        "foodId": "762",
+        "amountGrams": 1.2
+      }
+    ],
+    "instructions": [
+      "Ofen auf 200 °C Umluft vorheizen. Süsskartoffeln mit Schale in 2 cm grosse Würfel schneiden, mit 2 TL Olivenöl, Paprika, Thymian und der Hälfte des Salzes mischen und 15 Minuten rösten.",
+      "Peperoni in Streifen und Zwiebel in Spalten schneiden, dazugeben und weitere 15 Minuten rösten.",
+      "Poulet mit Pfeffer und dem restlichen Salz würzen und in 1 TL Olivenöl pro Seite 5–6 Minuten braten. In Streifen schneiden.",
+      "Kürbiskerne ohne Öl 2–3 Minuten rösten.",
+      "Joghurt mit Zitronensaft, geriebenem Knoblauch, 1 TL Olivenöl und Pfeffer verrühren.",
+      "Rucola und halbierte Tomaten anrichten, Ofengemüse und Poulet darauflegen, mit Joghurt beträufeln und mit Kürbiskernen und Microgreens bestreuen."
+    ]
+  },
+  {
+    "id": "griechische-falafel-bowl",
+    "name": "Griechische Falafel-Bowl",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "title": "Falafel",
+        "items": [
+          "120 g Kichererbsen, gekocht (Dose)",
+          "¼ Zwiebel",
+          "10 g Peterli und Dill",
+          "1 EL Vollkorn-Dinkelmehl",
+          "1 TL natives Olivenöl",
+          "½ TL Kreuzkümmel"
+        ]
+      },
+      {
+        "title": "Reis",
+        "items": [
+          "50 g Vollkornreis (oder 40 g Vollkorn- und 10 g schwarzer Reis)",
+          "1 TL natives Olivenöl",
+          "4 grüne Oliven",
+          "15 g Feta"
+        ]
+      },
+      {
+        "title": "Gemüse, Salat und Sauce",
+        "items": [
+          "60 g Karotten",
+          "60 g Zucchetti",
+          "1 TL natives Olivenöl",
+          "2 Cherrytomaten",
+          "30 g Blattsalat",
+          "8 g Tahini (Sesampaste)",
+          "2 TL Zitronensaft",
+          "10 g Peterli und Dill",
+          "½ Scheibe Vollkornbrot"
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "foodId": "1059",
+        "amountGrams": 120
+      },
+      {
+        "foodId": "368",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "373",
+        "amountGrams": 10
+      },
+      {
+        "foodId": "1042",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "428",
+        "amountGrams": 50
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "492",
+        "amountGrams": 12
+      },
+      {
+        "foodId": "549",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "355",
+        "amountGrams": 60
+      },
+      {
+        "foodId": "367",
+        "amountGrams": 60
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "348",
+        "amountGrams": 30
+      },
+      {
+        "foodId": "1127",
+        "amountGrams": 30
+      },
+      {
+        "foodId": "408",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 10
+      },
+      {
+        "foodId": "373",
         "amountGrams": 10
       },
       {
         "foodId": "821",
-        "amountGrams": 60
+        "amountGrams": 25
       }
     ],
     "instructions": [
-      "Eier in der Butter bei mittlerer Hitze unter Rühren stocken lassen.",
-      "Mit dem Vollkornbrot servieren."
+      "Reis 35 Minuten in Wasser kochen. Ofen auf 200 °C vorheizen.",
+      "Kichererbsen, Zwiebel, Kräuter, Kreuzkümmel und Mehl grob mixen, 4 Bällchen formen und mit 1 TL Olivenöl bestreichen.",
+      "Karotten und Zucchetti in Stängel schneiden, mit 1 TL Olivenöl mischen und mit den Falafel 25 Minuten backen. Die Falafel nach der Hälfte wenden.",
+      "Tahini mit Zitronensaft und 2 EL Wasser glatt rühren.",
+      "Reis mit 1 TL Olivenöl und Kräutern mischen, Oliven in Ringen und Feta darüberstreuen.",
+      "Alles mit Salat, Tomaten, Sauce und Brot anrichten. Kein zusätzliches Salz verwenden."
     ]
   },
   {
-    "id": "joghurt-honig-nuesse",
-    "name": "Naturjoghurt mit Honig und Nüssen",
-    "category": "Snack",
-    "ingredients": [
-      {
-        "foodId": "52",
-        "amountGrams": 150
-      },
-      {
-        "foodId": "472",
-        "amountGrams": 10
-      },
-      {
-        "foodId": "1170",
-        "amountGrams": 20
-      }
-    ]
-  },
-  {
-    "id": "pouletbrust-reis-broccoli",
-    "name": "Pouletbrust mit Reis und Broccoli",
+    "id": "vollkorn-tortillas-bohnen-gemuese",
+    "name": "Vollkorn-Tortillas mit Bohnen und Gemüse",
     "category": "Hauptmahlzeit",
-    "ingredients": [
+    "ingredientGroups": [
       {
-        "foodId": "22",
-        "amountGrams": 150
-      },
-      {
-        "foodId": "1067",
-        "amountGrams": 180
-      },
-      {
-        "foodId": "1005",
-        "amountGrams": 150
-      },
-      {
-        "foodId": "591",
-        "amountGrams": 10
+        "items": [
+          "1 Vollkorn-Tortilla, gekauft (ca. 120 g)",
+          "150 g rote Kidney-Bohnen, gekocht (Dose, gut abgespült)",
+          "½ kleine rote Zwiebel, Knoblauchzehe und etwas Rapsöl",
+          "1 TL Kakaopulver, ungesüsst (5 g)",
+          "1 Karotte (80 g)",
+          "100 g Cherrytomaten",
+          "40 g Blattsalat, gemischte Farben",
+          "10 g Microgreens",
+          "1 EL Leinöl, kaltgepresst",
+          "½ Zitrone (Saft) und 1 Scheibe zum Servieren",
+          "10 g Kürbiskerne"
+        ]
       }
     ],
-    "instructions": [
-      "Pouletbrust in Olivenöl braten, bis sie durchgegart ist.",
-      "Mit Reis und gedämpftem Broccoli anrichten."
-    ]
-  },
-  {
-    "id": "lachs-kartoffeln-spinat",
-    "name": "Lachs mit Kartoffeln und Spinat",
-    "category": "Hauptmahlzeit",
     "ingredients": [
       {
-        "foodId": "13354",
+        "foodId": "821",
+        "amountGrams": 120
+      },
+      {
+        "foodId": "13388",
         "amountGrams": 150
       },
       {
-        "foodId": "1057",
-        "amountGrams": 200
+        "foodId": "368",
+        "amountGrams": 30
       },
       {
-        "foodId": "1025",
-        "amountGrams": 100
+        "foodId": "356",
+        "amountGrams": 4
       },
       {
-        "foodId": "591",
-        "amountGrams": 10
-      }
-    ]
-  },
-  {
-    "id": "quinoa-bowl-avocado-tomate",
-    "name": "Quinoa-Bowl mit Avocado und Tomate",
-    "category": "Hauptmahlzeit",
-    "ingredients": [
-      {
-        "foodId": "13396",
-        "amountGrams": 150
+        "foodId": "600",
+        "amountGrams": 4
       },
       {
-        "foodId": "380",
+        "foodId": "355",
         "amountGrams": 80
       },
       {
@@ -136,82 +259,546 @@
         "amountGrams": 100
       },
       {
-        "foodId": "605",
+        "foodId": "1127",
+        "amountGrams": 40
+      },
+      {
+        "foodId": "371",
         "amountGrams": 10
       },
       {
-        "foodId": "591",
+        "foodId": "13405",
+        "amountGrams": 12
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "276",
         "amountGrams": 10
       }
     ],
     "instructions": [
-      "Quinoa mit gewürfelter Avocado und Tomate vermengen.",
-      "Mit Zitronensaft und Olivenöl abschmecken."
+      "Zwiebel und Knoblauch fein hacken und im Rapsöl 3 Minuten andünsten.",
+      "Bohnen, Kakao, je ½ TL Kreuzkümmel und Paprika sowie 3 EL Wasser dazugeben, 5 Minuten köcheln und grob zerdrücken.",
+      "Karotte in Stifte schneiden, Tomaten halbieren, Kürbiskerne ohne Öl 2 Minuten rösten.",
+      "Leinöl mit Zitronensaft und Pfeffer verrühren. Das Leinöl nicht erhitzen.",
+      "Tortilla in einer Pfanne ohne Öl kurz erwärmen, Bohnen darauf streichen, mit Salat, Karotten, Tomaten und Kürbiskernen belegen.",
+      "Mit dem Leinöl-Dressing beträufeln, mit Microgreens bestreuen und mit einer Zitronenscheibe servieren."
     ]
   },
   {
-    "id": "magerquark-apfel-honig",
-    "name": "Magerquark mit Apfel und Honig",
-    "category": "Snack",
-    "ingredients": [
+    "id": "overnight-oats-himbeeren-skyr",
+    "name": "Overnight Oats mit Himbeeren und Skyr",
+    "category": "Frühstück",
+    "ingredientGroups": [
       {
-        "foodId": "71",
-        "amountGrams": 150
-      },
-      {
-        "foodId": "378",
-        "amountGrams": 100
-      },
-      {
-        "foodId": "472",
-        "amountGrams": 5
+        "items": [
+          "50 g Haferflocken (Vollkorn)",
+          "12 g (1 EL) Chiasamen",
+          "150 g Skyr nature",
+          "1 dl Milch (halbentrahmt)",
+          "100 g Himbeeren (frisch oder tiefgekühlt)",
+          "4 Stück (ca. 60 g) Erdbeeren"
+        ]
       }
-    ]
-  },
-  {
-    "id": "gemuesepfanne-teigwaren",
-    "name": "Gemüsepfanne mit Teigwaren",
-    "category": "Hauptmahlzeit",
+    ],
     "ingredients": [
       {
-        "foodId": "367",
-        "amountGrams": 75
-      },
-      {
-        "foodId": "360",
+        "foodId": "198",
         "amountGrams": 50
       },
       {
-        "foodId": "368",
-        "amountGrams": 25
+        "foodId": "13457",
+        "amountGrams": 12
       },
       {
-        "foodId": "591",
-        "amountGrams": 7.5
+        "foodId": "custom-skyr-nature",
+        "amountGrams": 150
       },
       {
-        "foodId": "1063",
+        "foodId": "59",
         "amountGrams": 100
+      },
+      {
+        "foodId": "390",
+        "amountGrams": 100
+      },
+      {
+        "foodId": "385",
+        "amountGrams": 60
       }
     ],
     "instructions": [
-      "Zucchetti, Peperoni und Zwiebel in Olivenöl anbraten.",
-      "Mit den gekochten Teigwaren vermengen."
+      "Am Vorabend Haferflocken, Chiasamen, Skyr und Milch in einem Glas verrühren.",
+      "Die Hälfte der Himbeeren zerdrücken und unterrühren.",
+      "Zugedeckt mindestens 6 Stunden in den Kühlschrank stellen.",
+      "Am Morgen umrühren und mit den restlichen Himbeeren und den Erdbeeren servieren."
     ]
   },
   {
-    "id": "ice-kaffee-mub0zntv-erl0",
-    "name": "Ice Kaffee",
-    "category": "Getränk",
+    "id": "lachs-kartoffeln-bohnensalat",
+    "name": "Lachs mit Kartoffeln und Bohnensalat",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "items": [
+          "120 g Lachsfilet",
+          "250 g Kartoffeln (mit Schale)",
+          "2 TL natives Olivenöl",
+          "120 g Broccoli",
+          "80 g weisse Bohnen, gekocht",
+          "20 g rote Zwiebel",
+          "1 EL Zitronensaft",
+          "1 TL Rapsöl",
+          "1 EL Peterli",
+          "¼ TL Salz knapp (ca. 0,8 g)"
+        ]
+      }
+    ],
     "ingredients": [
       {
-        "foodId": "994",
+        "foodId": "194",
+        "amountGrams": 120
+      },
+      {
+        "foodId": "813",
+        "amountGrams": 250
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "351",
+        "amountGrams": 120
+      },
+      {
+        "foodId": "13388",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "368",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "600",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "373",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "762",
+        "amountGrams": 0.8
+      }
+    ],
+    "instructions": [
+      "Ofen auf 200 °C vorheizen. Kartoffeln mit Schale vierteln, mit Olivenöl, Rosmarin und der Hälfte des Salzes mischen und 35 Minuten backen.",
+      "Nach 20 Minuten den Lachs mit Pfeffer und Zitronenschale würzen und 12–15 Minuten mitbacken.",
+      "Broccoli in Röschen 5 Minuten dämpfen.",
+      "Bohnen abspülen und mit gehackter Zwiebel, Zitronensaft, Rapsöl, Peterli und dem restlichen Salz mischen.",
+      "Alles zusammen anrichten."
+    ]
+  },
+  {
+    "id": "couscous-salatbowl",
+    "name": "Couscous-Salatbowl",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "items": [
+          "60 g Vollkorn-Couscous",
+          "100 g Kichererbsen, gekocht",
+          "50 g Federkohl",
+          "50 g Granatapfelkerne",
+          "80 g Gurke",
+          "2 EL Peterli und Minze",
+          "15 g Baumnüsse",
+          "Saft von ½ Zitrone",
+          "2 TL natives Olivenöl",
+          "20 g Feta",
+          "1 kleine Prise Salz"
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "foodId": "14191",
+        "amountGrams": 140
+      },
+      {
+        "foodId": "1059",
         "amountGrams": 100
       },
       {
-        "foodId": "1194",
-        "amountGrams": 150
+        "foodId": "13400",
+        "amountGrams": 50
+      },
+      {
+        "foodId": "13882",
+        "amountGrams": 50
+      },
+      {
+        "foodId": "354",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "373",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "463",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "271",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "549",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "762",
+        "amountGrams": 0.4
       }
+    ],
+    "instructions": [
+      "Couscous mit 1 dl kochendem Wasser übergiessen und zugedeckt 10 Minuten quellen lassen.",
+      "Federkohl ohne Stiele fein schneiden und mit Zitronensaft und Olivenöl 1 Minute einmassieren.",
+      "Gurke würfeln, Kräuter hacken, Baumnüsse grob hacken.",
+      "Alles mit Kichererbsen und Couscous mischen und mit Salz und Pfeffer abschmecken.",
+      "Mit Granatapfelkernen und Feta servieren."
+    ]
+  },
+  {
+    "id": "vollkornpenne-gemuese",
+    "name": "Vollkornpenne mit Gemüse",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "items": [
+          "80 g Vollkornpenne",
+          "150 g Zucchetti",
+          "150 g Cherrytomaten",
+          "80 g weisse Bohnen, gekocht (Dose, abgespült)",
+          "1 Knoblauchzehe",
+          "1 EL natives Olivenöl",
+          "15 g Parmesan",
+          "10 g Baumnüsse, grob gehackt",
+          "einige Blätter Basilikum",
+          "1 Prise Salz (ca. 0,6 g)"
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "foodId": "801",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "367",
+        "amountGrams": 150
+      },
+      {
+        "foodId": "348",
+        "amountGrams": 150
+      },
+      {
+        "foodId": "13388",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "356",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 12
+      },
+      {
+        "foodId": "482",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "271",
+        "amountGrams": 10
+      },
+      {
+        "foodId": "464",
+        "amountGrams": 3
+      },
+      {
+        "foodId": "762",
+        "amountGrams": 0.6
+      }
+    ],
+    "instructions": [
+      "Penne in Wasser bissfest kochen (10–12 Minuten).",
+      "Zucchetti würfeln, Knoblauch hacken und beides im Olivenöl 5 Minuten dünsten.",
+      "Halbierte Tomaten und abgespülte Bohnen dazugeben und 3 Minuten köcheln.",
+      "Pasta untermischen und mit Salz und Pfeffer abschmecken.",
+      "Mit Parmesan, Baumnüssen und Basilikum servieren."
+    ]
+  },
+  {
+    "id": "gefuellte-peperoni-quinoa",
+    "name": "Gefüllte Peperoni mit Quinoa",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "items": [
+          "1 grosse rote Peperoni (ca. 200 g)",
+          "65 g Quinoa",
+          "100 g schwarze Bohnen, gekocht",
+          "40 g Mais (Dose)",
+          "100 g gehackte Tomaten (Dose)",
+          "30 g Zwiebel",
+          "2 TL natives Olivenöl",
+          "25 g Mozzarella",
+          "Saft von ¼ Limette oder Zitrone",
+          "1 Prise Salz"
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "foodId": "360",
+        "amountGrams": 200
+      },
+      {
+        "foodId": "13394",
+        "amountGrams": 65
+      },
+      {
+        "foodId": "13388",
+        "amountGrams": 100
+      },
+      {
+        "foodId": "632",
+        "amountGrams": 40
+      },
+      {
+        "foodId": "637",
+        "amountGrams": 100
+      },
+      {
+        "foodId": "368",
+        "amountGrams": 30
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "82",
+        "amountGrams": 25
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "762",
+        "amountGrams": 0.4
+      }
+    ],
+    "instructions": [
+      "Quinoa in der doppelten Menge Wasser 15 Minuten kochen. Ofen auf 200 °C vorheizen.",
+      "Zwiebel hacken und im Olivenöl andünsten. Tomaten, Bohnen, Mais, Kreuzkümmel, Paprika und Salz dazugeben und 5 Minuten köcheln. Quinoa und Limettensaft untermischen.",
+      "Peperoni längs halbieren und entkernen, füllen und in eine Form legen.",
+      "Mit Mozzarella belegen und 20–25 Minuten backen."
+    ]
+  },
+  {
+    "id": "zitronen-poulet-bowl-birne-feta",
+    "name": "Zitronen-Poulet-Bowl mit Birne und Feta",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "items": [
+          "110 g Pouletbrust",
+          "Saft von ½ Zitrone",
+          "1 TL Senf",
+          "2 TL natives Olivenöl",
+          "150 g Süsskartoffel",
+          "½ rote Zwiebel",
+          "1 TL Rapsöl",
+          "40 g Belugalinsen",
+          "60 g grüne Bohnen",
+          "30 g Babyspinat",
+          "15 g Rucola",
+          "½ Birne",
+          "20 g Feta",
+          "1 TL Randenpulver (oder gefriergetrocknete Himbeeren)",
+          "15 g Baumnüsse",
+          "1 EL Granatapfelkerne",
+          "1 Prise Salz (ca. 0,4 g)"
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "foodId": "22",
+        "amountGrams": 110
+      },
+      {
+        "foodId": "605",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "13464",
+        "amountGrams": 5
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 8
+      },
+      {
+        "foodId": "13406",
+        "amountGrams": 150
+      },
+      {
+        "foodId": "368",
+        "amountGrams": 40
+      },
+      {
+        "foodId": "600",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "370",
+        "amountGrams": 40
+      },
+      {
+        "foodId": "353",
+        "amountGrams": 60
+      },
+      {
+        "foodId": "365",
+        "amountGrams": 30
+      },
+      {
+        "foodId": "468",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "382",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "549",
+        "amountGrams": 20
+      },
+      {
+        "foodId": "451",
+        "amountGrams": 3
+      },
+      {
+        "foodId": "271",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "13882",
+        "amountGrams": 15
+      },
+      {
+        "foodId": "762",
+        "amountGrams": 0.4
+      }
+    ],
+    "instructions": [
+      "Ofen auf 200 °C vorheizen. Poulet mit 1 EL Zitronensaft, ½ TL Senf, 1 TL Olivenöl und Thymian einreiben.",
+      "Süsskartoffel würfeln, Zwiebel in Spalten schneiden, mit Rapsöl mischen und 25 Minuten backen. Nach 5 Minuten Poulet und Birnenschnitze dazulegen.",
+      "Linsen 20 Minuten kochen, die Bohnen in den letzten 6 Minuten dazugeben.",
+      "Restlichen Zitronensaft, Senf und Olivenöl verrühren und mit Spinat und Rucola mischen.",
+      "Alles anrichten, Poulet in Tranchen schneiden. Feta mit Randenpulver, Baumnüssen und Granatapfel darüberstreuen."
+    ]
+  },
+  {
+    "id": "gemuese-paella",
+    "name": "Gemüse-Paella",
+    "category": "Hauptmahlzeit",
+    "ingredientGroups": [
+      {
+        "items": [
+          "80 g Vollkornreis",
+          "30 g Zwiebel",
+          "1 Knoblauchzehe",
+          "80 g rote Peperoni",
+          "100 g gehackte Tomaten (Dose)",
+          "60 g Erbsen (tiefgekühlt)",
+          "60 g grüne Bohnen",
+          "80 g weisse Bohnen, gekocht",
+          "1½ EL natives Olivenöl",
+          "1,2 dl Gemüsebouillon und 1,5 dl Wasser",
+          "Zitronenschnitz"
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "foodId": "428",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "368",
+        "amountGrams": 30
+      },
+      {
+        "foodId": "356",
+        "amountGrams": 4
+      },
+      {
+        "foodId": "360",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "637",
+        "amountGrams": 100
+      },
+      {
+        "foodId": "14219",
+        "amountGrams": 60
+      },
+      {
+        "foodId": "353",
+        "amountGrams": 60
+      },
+      {
+        "foodId": "13388",
+        "amountGrams": 80
+      },
+      {
+        "foodId": "591",
+        "amountGrams": 18
+      },
+      {
+        "foodId": "664",
+        "amountGrams": 120
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch im Olivenöl andünsten, Peperoni in Streifen dazugeben und 3 Minuten mitdünsten.",
+      "Reis mit Safran und geräuchertem Paprika kurz mitdünsten.",
+      "Tomaten, Bouillon und Wasser dazugiessen und zugedeckt 35 Minuten köcheln, bei Bedarf wenig Wasser nachgiessen.",
+      "Grüne Bohnen nach 25 Minuten, Erbsen und weisse Bohnen nach 30 Minuten dazugeben.",
+      "Mit einem Zitronenschnitz servieren."
     ]
   }
 ]

@@ -1,4 +1,4 @@
-import type { Recipe, RecipeIngredient } from '../recipes/models/recipe.ts'
+import type { Recipe, RecipeIngredient, RecipeIngredientGroup } from '../recipes/models/recipe.ts'
 import type { Menu } from './models/menu.ts'
 import type { MealCategory } from '../../utils/mealCategoryIcon.ts'
 
@@ -103,9 +103,20 @@ export function isValidRecipe(value: unknown): value is Recipe {
     Array.isArray(v.ingredients) &&
     v.ingredients.length > 0 &&
     v.ingredients.every(isValidRecipeIngredient) &&
-    (v.instructions === undefined ||
-      (Array.isArray(v.instructions) && v.instructions.every((s) => typeof s === 'string')))
+    (v.ingredientGroups === undefined ||
+      (Array.isArray(v.ingredientGroups) && v.ingredientGroups.every(isValidIngredientGroup))) &&
+    (v.instructions === undefined || isStringArray(v.instructions))
   )
+}
+
+function isStringArray(value: unknown): value is string[] {
+  return Array.isArray(value) && value.every((s) => typeof s === 'string')
+}
+
+function isValidIngredientGroup(value: unknown): value is RecipeIngredientGroup {
+  if (!value || typeof value !== 'object') return false
+  const v = value as Record<string, unknown>
+  return (v.title === undefined || typeof v.title === 'string') && isStringArray(v.items)
 }
 
 export function isValidRecipeArray(value: unknown): value is Recipe[] {

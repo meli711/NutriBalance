@@ -109,3 +109,41 @@ test('isValidRecipe prüft category nur auf den Typ, nicht gegen MEAL_CATEGORIES
   assert.equal(isValidRecipe({ ...base, category: 'irgendwas-unbekanntes' }), true)
   assert.equal(isValidRecipe({ ...base, category: 3 }), false) // falscher Typ
 })
+
+test('isValidRecipe akzeptiert Zutatengruppen und Zubereitung (Instruktion 25), lehnt falsche Typen ab', () => {
+  const base = { id: 'r', name: 'Rezept', ingredients: [{ foodId: '198', amountGrams: 50 }] }
+
+  assert.equal(isValidRecipe(base), true)
+  assert.equal(
+    isValidRecipe({
+      ...base,
+      ingredientGroups: [
+        { title: 'Falafel', items: ['120 g Kichererbsen'] },
+        { items: ['1 TL Öl'] },
+      ],
+      instructions: ['Schritt eins', 'Schritt zwei'],
+    }),
+    true,
+  )
+  assert.equal(isValidRecipe({ ...base, instructions: [] }), true)
+  assert.equal(isValidRecipe({ ...base, ingredientGroups: [{ items: 'kein Array' }] }), false)
+  assert.equal(isValidRecipe({ ...base, instructions: [1, 2] }), false)
+})
+
+test('die ausgelieferte recipes.json ist gültig und enthält genau die 10 Rezepte aus Instruktion 25', async () => {
+  const { readFile } = await import('node:fs/promises')
+  const recipes: unknown = JSON.parse(
+    await readFile(new URL('../../../public/data/recipes.json', import.meta.url), 'utf8'),
+  )
+
+  assert.equal(isValidRecipeArray(recipes), true)
+  const list = recipes as { name: string; category?: string; instructions?: string[] }[]
+  assert.equal(list.length, 10)
+  assert.deepEqual(
+    list.filter((r) => r.category === 'Frühstück').map((r) => r.name),
+    ['Overnight Oats mit Himbeeren und Skyr'],
+  )
+  assert.ok(list.every((r) => r.category === 'Frühstück' || r.category === 'Hauptmahlzeit'))
+  // Nummerierung entsteht erst in der Anzeige, nicht im gespeicherten Text.
+  assert.ok(list.every((r) => (r.instructions ?? []).every((step) => !/^\d+\./.test(step))))
+})

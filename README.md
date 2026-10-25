@@ -151,6 +151,7 @@ entspricht grob einem Commit `Instruktion N: …`.
 | 22  | Eigene Menüs nachträglich bearbeiten (Name/Beschreibung/Kategorie/Zutaten), In-Place im Detail-Screen wie bei eigenen Zutaten                                                   | [`22-claude-code-menu-bearbeiten.md`](Instruktionen/22-claude-code-menu-bearbeiten.md)                         |
 | 23  | Vitamin B12 und Folat als ausgewertete Nährstoffe (Nährwerttabellen, Chart, Profil, Verlauf), ohne Datenmigration                                                               | [`23-claude-code-vitamin-b12-folat.md`](Instruktionen/23-claude-code-vitamin-b12-folat.md)                     |
 | 24  | Fett in der Nährwerttabelle nach gesättigten/einfach/mehrfach ungesättigten Fettsäuren aufgeschlüsselt (reine Information, ohne Bedarfsvergleich)                               | [`24-claude-code-fettsaeuren.md`](Instruktionen/24-claude-code-fettsaeuren.md)                                 |
+| 25  | Rezepte ersetzt (10 neue Rezepte), Zutaten im Wortlaut der Vorlage (mit Gruppen) und Zubereitung als nummerierte Liste nur in der Detailansicht                                 | [`25-claude-code-rezepte.md`](Instruktionen/25-claude-code-rezepte.md)                                         |
 
 Ergänzend: [`DESIGN.md`](Instruktionen/DESIGN.md) — Design-Plan zu Instruktion 7
 (Farbpalette, Typografie, Bildsprache, konkrete UI-Anpassungen).

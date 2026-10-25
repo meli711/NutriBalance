@@ -575,6 +575,28 @@ textarea:focus-visible,
   border-bottom: 1px solid var(--color-border);
 }
 
+.recipe-detail__group-title {
+  margin: var(--space-sm) 0 0;
+  font-size: 1rem;
+}
+
+.recipe-detail__ingredients,
+.recipe-detail__steps {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.recipe-detail__ingredients li,
+.recipe-detail__steps li {
+  padding: var(--space-xs) 0;
+}
+
+.recipe-detail__basis summary {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
 .recipe-detail__incomplete {
   color: var(--color-support);
   cursor: help;
